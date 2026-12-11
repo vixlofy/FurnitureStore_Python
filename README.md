@@ -1,29 +1,31 @@
 # Furniture Store Management System
 
-A desktop application for managing furniture store operations, developed with Python, PyQt6 and PostgreSQL.
+Desktop application for managing a furniture store, developed using **Python, PyQt6 and PostgreSQL**.
 
 ## About the Project
 
-The application provides tools for managing products, customers, suppliers, inventory and sales orders. It helps organize the main business processes of a furniture store through a graphical user interface.
+The application is designed to automate the daily operations of a furniture store. It provides tools for managing products, customers, suppliers, inventory and sales orders through a graphical user interface.
+
+The project demonstrates the use of object-oriented programming, database interaction, SQL queries and application architecture.
 
 ## Screenshots
 
 ### Clients
-![Dashboard](screenshots/clients.png)
+![Clients](screenshots/clients.png)
 
-### Product Management
+### Products
 ![Products](screenshots/products.png)
 
-### Order Management
+### Orders
 ![Orders](screenshots/orders.png)
 
-### Inventory Management
+### Inventory
 ![Inventory](screenshots/inventory.png)
 
 ## Features
 
 - Product and category management
-- Supplier and customer management
+- Customer and supplier management
 - Inventory tracking
 - Stock receipt and write-off operations
 - Order management
@@ -33,26 +35,33 @@ The application provides tools for managing products, customers, suppliers, inve
 
 ## Technologies
 
-- Python
-- PyQt6
-- PostgreSQL
-- SQLAlchemy
-- psycopg2
-- python-dotenv
+- **Python** — application logic
+- **PyQt6** — graphical user interface
+- **PostgreSQL** — relational database
+- **SQLAlchemy** — database interaction and ORM
+- **SQL** — database queries and operations
+- **Git** — version control
 
 ## Project Structure
 
-| Directory / File | Description |
-|---|---|
-| `repository/` | Database access and queries |
-| `services/` | Application business logic |
-| `sql/` | SQL scripts |
-| `ui/` | Graphical user interface |
-| `config.py` | Application configuration |
-| `database.py` | Database connection |
-| `models.py` | Data models |
-| `main.py` | Application entry point |
-| `requirements.txt` | Python dependencies |
+```text
+FurnitureStore_Python/
+│
+├── repository/       # Database operations
+├── services/         # Business logic
+├── sql/              # SQL scripts
+├── ui/               # Application interface
+├── screenshots/      # Application screenshots
+│
+├── config.py         # Application configuration
+├── database.py       # Database connection
+├── exceptions.py     # Custom exceptions
+├── main.py           # Application entry point
+├── models.py         # Data models
+├── requirements.txt  # Project dependencies
+├── .env.example      # Example environment variables
+└── .gitignore
+```
 
 ## Installation and Setup
 
@@ -60,42 +69,41 @@ The application provides tools for managing products, customers, suppliers, inve
 
 ```bash
 git clone https://github.com/vixlofy/FurnitureStore_Python.git
+```
+
+### 2. Open the project directory
+
+```bash
 cd FurnitureStore_Python
 ```
 
-### 2. Create a virtual environment
+### 3. Create a virtual environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 3. Activate the virtual environment
+### 4. Activate the virtual environment
 
-Windows:
+**Windows:**
 
-```powershell
+```bash
 .venv\Scripts\activate
 ```
 
-### 4. Install dependencies
+### 5. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Configure environment variables
+### 6. Configure the database
 
-Copy the example environment file:
-
-```powershell
-Copy-Item .env.example .env
-```
-
-Edit `.env` and specify your PostgreSQL connection settings.
-
-### 6. Set up the database
-
-Create a PostgreSQL database and execute the SQL initialization script from the `sql/` directory.
+- Make sure PostgreSQL is installed and running.
+- Create a database for the application.
+- Copy `.env.example` to `.env`.
+- Configure the database connection parameters in `.env`.
+- Execute the SQL initialization script from the `sql/` directory.
 
 ### 7. Run the application
 
@@ -105,4 +113,5 @@ python main.py
 
 ## Project Status
 
-Educational project developed to gain practical experience in Python desktop application development, database integration and software architecture.
+Educational project developed to gain practical experience in Python desktop application development, database design and SQL.
+
