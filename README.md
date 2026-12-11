@@ -8,8 +8,8 @@ The application provides tools for managing products, customers, suppliers, inve
 
 ## Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+### Clients
+![Dashboard](screenshots/clients.png)
 
 ### Product Management
 ![Products](screenshots/products.png)
