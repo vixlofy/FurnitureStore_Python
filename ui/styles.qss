@@ -1,0 +1,173 @@
+/* Core palette */
+QWidget {
+    background-color: #f7f0e8;
+    color: #3c2414;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 14px;
+}
+
+QWidget#contentArea {
+    background-color: #f7f0e8;
+}
+
+QFrame#sidebar {
+    background-color: #48301a;
+    border-radius: 20px;
+}
+
+QLabel#brandTitle {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #f8dfac;
+}
+
+/* Navigation */
+QListWidget#navList {
+    border: none;
+    padding: 12px;
+    background: transparent;
+}
+
+QListWidget#navList::item {
+    padding: 12px 16px;
+    border-radius: 14px;
+    margin: 6px 0;
+    color: #f2d3a2;
+    font-weight: 500;
+}
+
+QListWidget#navList::item:selected {
+    background: #c57534;
+    color: #fff9f2;
+}
+
+QListWidget#navList::item:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #fde7c4;
+}
+
+/* Buttons & Inputs */
+QPushButton {
+    background-color: #b16a2f;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color: #fdf8f1;
+    font-weight: 600;
+    border: none;
+}
+
+QPushButton:disabled {
+    background-color: #c9b09b;
+    color: #7e6a58;
+}
+
+QPushButton:hover {
+    background-color: #c57534;
+}
+
+QPushButton:pressed {
+    background-color: #9a5827;
+}
+
+QLineEdit, QComboBox, QTextEdit, QSpinBox, QDoubleSpinBox {
+    background-color: #fff9f2;
+    border: 1px solid #d8c6b5;
+    border-radius: 10px;
+    padding: 6px 10px;
+    color: #3c2414;
+}
+
+QLineEdit:focus, QComboBox:focus, QTextEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus {
+    border-color: #b16a2f;
+}
+
+/* Tables */
+QTableView {
+    background-color: #fdf9f4;
+    alternate-background-color: #f3e6d8;
+    gridline-color: #e6d8c9;
+    border: 1px solid #e3d5c5;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+QHeaderView::section {
+    background-color: #f4e7db;
+    color: #3d2a19;
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #e1d2c4;
+    font-weight: 600;
+}
+
+QTableView::item:selected {
+    background-color: rgba(177, 106, 47, 0.22);
+    color: #2b1d11;
+}
+
+QTableCornerButton::section {
+    background-color: #f4e7db;
+    border: none;
+}
+
+/* Cards & groups */
+QGroupBox {
+    border: 1px solid #dfcdbb;
+    border-radius: 16px;
+    margin-top: 16px;
+    background-color: #fdf9f4;
+    padding-top: 14px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 12px;
+    color: #7e6a58;
+    font-weight: 600;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    border: none;
+    background: transparent;
+    width: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #d3bea8;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #b16a2f;
+}
+
+/* Typographic helpers */
+QLabel[role="caption"] {
+    color: #8f7a66;
+    font-size: 13px;
+}
+
+QLabel[role="muted"] {
+    color: #b19c85;
+}
+
+QLabel[role="accent"] {
+    color: #b16a2f;
+    font-weight: 600;
+}
+
+QLabel[role="danger"] {
+    color: #d8524f;
+    font-weight: 600;
+}
+
+QLabel[role="success"] {
+    color: #4ca271;
+    font-weight: 600;
+}
