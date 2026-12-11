@@ -1,10 +1,24 @@
 # Furniture Store Management System
 
-Desktop application for managing a furniture store, developed using Python, PyQt6 and PostgreSQL.
+A desktop application for managing furniture store operations, developed with Python, PyQt6 and PostgreSQL.
 
-## About the project
+## About the Project
 
-The application is designed to automate the main operations of a furniture store, including product management, inventory control, customer management and order processing.
+The application provides tools for managing products, customers, suppliers, inventory and sales orders. It helps organize the main business processes of a furniture store through a graphical user interface.
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Product Management
+![Products](screenshots/products.png)
+
+### Order Management
+![Orders](screenshots/orders.png)
+
+### Inventory Management
+![Inventory](screenshots/inventory.png)
 
 ## Features
 
@@ -23,60 +37,72 @@ The application is designed to automate the main operations of a furniture store
 - PyQt6
 - PostgreSQL
 - SQLAlchemy
-- SQL
+- psycopg2
+- python-dotenv
 
-## Project structure
+## Project Structure
 
-- `repository/` — database operations
-- `services/` — business logic
-- `sql/` — SQL scripts
-- `ui/` — application interface
-- `models.py` — data models
-- `database.py` — database connection
-- `main.py` — application entry point
+| Directory / File | Description |
+|---|---|
+| `repository/` | Database access and queries |
+| `services/` | Application business logic |
+| `sql/` | SQL scripts |
+| `ui/` | Graphical user interface |
+| `config.py` | Application configuration |
+| `database.py` | Database connection |
+| `models.py` | Data models |
+| `main.py` | Application entry point |
+| `requirements.txt` | Python dependencies |
 
-## Installation and launch
+## Installation and Setup
 
-1. Clone the repository:
+### 1. Clone the repository
 
-   ```bash
-   git clone https://github.com/vixlofy/FurnitureStore_Python.git
-   ```
+```bash
+git clone https://github.com/vixlofy/FurnitureStore_Python.git
+cd FurnitureStore_Python
+```
 
-2. Open the project directory:
+### 2. Create a virtual environment
 
-   ```bash
-   cd FurnitureStore-Python
-   ```
+```bash
+python -m venv .venv
+```
 
-3. Create a virtual environment:
+### 3. Activate the virtual environment
 
-   ```bash
-   python -m venv .venv
-   ```
+Windows:
 
-4. Activate it on Windows:
+```powershell
+.venv\Scripts\activate
+```
 
-   ```bash
-   .venv\Scripts\activate
-   ```
+### 4. Install dependencies
 
-5. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+### 5. Configure environment variables
 
-6. Configure the database connection using `.env.example`.
+Copy the example environment file:
 
-7. Create the PostgreSQL database and execute the SQL script from the `sql/` directory.
+```powershell
+Copy-Item .env.example .env
+```
 
-8. Run the application:
+Edit `.env` and specify your PostgreSQL connection settings.
 
-   ```bash
-   python main.py
-   ```
+### 6. Set up the database
 
-## Project status
+Create a PostgreSQL database and execute the SQL initialization script from the `sql/` directory.
 
-Educational project developed for practical experience with Python, desktop application development and relational databases.
+### 7. Run the application
+
+```bash
+python main.py
+```
+
+## Project Status
+
+Educational project developed to gain practical experience in Python desktop application development, database integration and software architecture.
